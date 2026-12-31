@@ -1,0 +1,264 @@
+[gd_scene format=3 uid="uid://dvli3ycmib5w"]
+
+[ext_resource type="Texture2D" uid="uid://d0cath33abaom" path="res://Specific/Scenes/Level Editor/Assets/moon_mage_ground_tiles.png" id="1_1hmtp"]
+[ext_resource type="Script" uid="uid://b0xnke2453hc4" path="res://Specific/Scenes/Level Editor/level_editor.gd" id="1_j8ut1"]
+[ext_resource type="Script" uid="uid://csb6kejv6ha02" path="res://Specific/Scenes/Level Editor/object_cursor.gd" id="1_t1ce0"]
+[ext_resource type="PackedScene" uid="uid://bi8nh23hiaom3" path="res://Specific/Scenes/Level Editor/base_level.tscn" id="2_4e5wq"]
+[ext_resource type="Theme" uid="uid://bw4anu40tt115" path="res://Common/UI/Theme/MoonMages.tres" id="3_txbkx"]
+[ext_resource type="Script" uid="uid://eac15cfc2mjj" path="res://Specific/Scenes/Level Editor/set_cursor_object_button.gd" id="4_7vv18"]
+[ext_resource type="Script" uid="uid://3t6x5e78bs3p" path="res://Specific/Scenes/Level Editor/save_game_display.gd" id="7_i45bh"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j8ut1"]
+atlas = ExtResource("1_1hmtp")
+region = Rect2(0, 48, 16, 16)
+
+[node name="LevelEditor" type="Node2D" unique_id=51152375 node_paths=PackedStringArray("current_level", "save_window", "load_window", "save_file_name", "load_file_name", "object_cursor")]
+script = ExtResource("1_j8ut1")
+current_level = NodePath("Level")
+base_level = ExtResource("2_4e5wq")
+save_window = NodePath("SaveWindow")
+load_window = NodePath("LoadWindow")
+save_file_name = NodePath("SaveWindow/Control/VBoxContainer/LineEdit")
+load_file_name = NodePath("LoadWindow/Control/VBoxContainer/LineEdit")
+object_cursor = NodePath("ObjectCursor")
+
+[node name="ObjectCursor" type="Node2D" parent="." unique_id=289732426 node_paths=PackedStringArray("level_editor")]
+script = ExtResource("1_t1ce0")
+level_editor = NodePath("..")
+
+[node name="Sprite" type="Sprite2D" parent="ObjectCursor" unique_id=375673892]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=800472792]
+
+[node name="EditorMenu" type="Control" parent="CanvasLayer" unique_id=1910571568]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("3_txbkx")
+
+[node name="TabContainer" type="TabContainer" parent="CanvasLayer/EditorMenu" unique_id=906738965]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 37.0
+offset_top = 28.0
+offset_right = -568.0
+offset_bottom = -28.0
+grow_horizontal = 2
+grow_vertical = 2
+current_tab = 2
+
+[node name="Tiles" type="TabBar" parent="CanvasLayer/EditorMenu/TabContainer" unique_id=1771244716]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CanvasLayer/EditorMenu/TabContainer/Tiles" unique_id=1685981802]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/EditorMenu/TabContainer/Tiles/ScrollContainer" unique_id=1946266069]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/EditorMenu/TabContainer/Tiles/ScrollContainer/VBoxContainer" unique_id=1263418925]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/EditorMenu/TabContainer/Tiles/ScrollContainer/VBoxContainer/HBoxContainer" unique_id=1620295580]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="CanvasLayer/EditorMenu/TabContainer/Tiles/ScrollContainer/VBoxContainer/HBoxContainer/MarginContainer" unique_id=1509010023]
+layout_mode = 2
+icon = SubResource("AtlasTexture_j8ut1")
+icon_alignment = 1
+script = ExtResource("4_7vv18")
+
+[node name="Objects" type="TabBar" parent="CanvasLayer/EditorMenu/TabContainer" unique_id=1193378651]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CanvasLayer/EditorMenu/TabContainer/Objects" unique_id=1277505028]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/EditorMenu/TabContainer/Objects/ScrollContainer" unique_id=1831660506]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/EditorMenu/TabContainer/Objects/ScrollContainer/VBoxContainer" unique_id=1121300841]
+layout_mode = 2
+
+[node name="Menu" type="TabBar" parent="CanvasLayer/EditorMenu/TabContainer" unique_id=1483855878]
+layout_mode = 2
+metadata/_tab_index = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/EditorMenu/TabContainer/Menu" unique_id=1623167476]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -61.5
+offset_right = 61.5
+offset_bottom = 311.0
+grow_horizontal = 2
+
+[node name="NewMargin" type="MarginContainer" parent="CanvasLayer/EditorMenu/TabContainer/Menu/VBoxContainer" unique_id=1345559998]
+layout_mode = 2
+
+[node name="New" type="Button" parent="CanvasLayer/EditorMenu/TabContainer/Menu/VBoxContainer/NewMargin" unique_id=1600121363]
+layout_mode = 2
+text = "New"
+
+[node name="SaveMargin" type="MarginContainer" parent="CanvasLayer/EditorMenu/TabContainer/Menu/VBoxContainer" unique_id=2016893268]
+layout_mode = 2
+
+[node name="Save" type="Button" parent="CanvasLayer/EditorMenu/TabContainer/Menu/VBoxContainer/SaveMargin" unique_id=1205706102]
+layout_mode = 2
+text = "Save"
+
+[node name="LoadMargin" type="MarginContainer" parent="CanvasLayer/EditorMenu/TabContainer/Menu/VBoxContainer" unique_id=1097175598]
+layout_mode = 2
+
+[node name="Load" type="Button" parent="CanvasLayer/EditorMenu/TabContainer/Menu/VBoxContainer/LoadMargin" unique_id=134291245]
+layout_mode = 2
+text = "Load"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=682487981]
+position = Vector2(480, 270)
+
+[node name="SaveWindow" type="Window" parent="." unique_id=676603475]
+oversampling_override = 1.0
+initial_position = 1
+size = Vector2i(384, 384)
+theme = ExtResource("3_txbkx")
+
+[node name="Control" type="Control" parent="SaveWindow" unique_id=749845821]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("3_txbkx")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="SaveWindow/Control" unique_id=2138875985]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="SaveWindow/Control/VBoxContainer" unique_id=1832036276]
+layout_mode = 2
+text = "Save your level as:"
+
+[node name="LineEdit" type="LineEdit" parent="SaveWindow/Control/VBoxContainer" unique_id=23769244]
+layout_mode = 2
+placeholder_text = "level name"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="SaveWindow/Control/VBoxContainer" unique_id=754706947]
+layout_mode = 2
+
+[node name="Cancel" type="Button" parent="SaveWindow/Control/VBoxContainer/HBoxContainer" unique_id=1891143985]
+layout_mode = 2
+text = "Cancel
+"
+
+[node name="Save" type="Button" parent="SaveWindow/Control/VBoxContainer/HBoxContainer" unique_id=49945527]
+layout_mode = 2
+text = "Save"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="SaveWindow/Control/VBoxContainer" unique_id=1598723537]
+custom_minimum_size = Vector2(20, 200)
+layout_mode = 2
+
+[node name="SaveGameDisplay" type="VBoxContainer" parent="SaveWindow/Control/VBoxContainer/ScrollContainer" unique_id=2110650330 node_paths=PackedStringArray("window", "line_edit")]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+script = ExtResource("7_i45bh")
+window = NodePath("../../../..")
+line_edit = NodePath("../../LineEdit")
+
+[node name="LineEdit" type="LineEdit" parent="SaveWindow/Control/VBoxContainer/ScrollContainer/SaveGameDisplay" unique_id=4671344]
+layout_mode = 2
+placeholder_text = "level name"
+
+[node name="LineEdit2" type="LineEdit" parent="SaveWindow/Control/VBoxContainer/ScrollContainer/SaveGameDisplay" unique_id=314711700]
+layout_mode = 2
+placeholder_text = "level name"
+
+[node name="LineEdit3" type="LineEdit" parent="SaveWindow/Control/VBoxContainer/ScrollContainer/SaveGameDisplay" unique_id=99824093]
+layout_mode = 2
+placeholder_text = "level name"
+
+[node name="LineEdit4" type="LineEdit" parent="SaveWindow/Control/VBoxContainer/ScrollContainer/SaveGameDisplay" unique_id=940876691]
+layout_mode = 2
+placeholder_text = "level name"
+
+[node name="LoadWindow" type="Window" parent="." unique_id=976369763]
+oversampling_override = 1.0
+initial_position = 1
+size = Vector2i(512, 128)
+visible = false
+theme = ExtResource("3_txbkx")
+
+[node name="Control" type="Control" parent="LoadWindow" unique_id=1073992970]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("3_txbkx")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="LoadWindow/Control" unique_id=881138963]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="LoadWindow/Control/VBoxContainer" unique_id=1646114814]
+layout_mode = 2
+text = "Save your level as:"
+
+[node name="LineEdit" type="LineEdit" parent="LoadWindow/Control/VBoxContainer" unique_id=494462661]
+layout_mode = 2
+placeholder_text = "level name"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="LoadWindow/Control/VBoxContainer" unique_id=1652691255]
+layout_mode = 2
+
+[node name="Cancel" type="Button" parent="LoadWindow/Control/VBoxContainer/HBoxContainer" unique_id=1086972795]
+layout_mode = 2
+text = "Cancel
+"
+
+[node name="Load" type="Button" parent="LoadWindow/Control/VBoxContainer/HBoxContainer" unique_id=1055581119]
+layout_mode = 2
+text = "Load"
+
+[connection signal="pressed" from="CanvasLayer/EditorMenu/TabContainer/Menu/VBoxContainer/NewMargin/New" to="." method="new_level"]
+[connection signal="pressed" from="CanvasLayer/EditorMenu/TabContainer/Menu/VBoxContainer/SaveMargin/Save" to="." method="save_level_popup"]
+[connection signal="pressed" from="CanvasLayer/EditorMenu/TabContainer/Menu/VBoxContainer/LoadMargin/Load" to="." method="load_level_popup"]
+[connection signal="close_requested" from="SaveWindow" to="." method="save_level_popup_close"]
+[connection signal="pressed" from="SaveWindow/Control/VBoxContainer/HBoxContainer/Cancel" to="." method="save_level_popup_close"]
+[connection signal="pressed" from="SaveWindow/Control/VBoxContainer/HBoxContainer/Save" to="." method="save_level"]
+[connection signal="close_requested" from="LoadWindow" to="." method="load_level_popup_close"]
+[connection signal="pressed" from="LoadWindow/Control/VBoxContainer/HBoxContainer/Cancel" to="." method="load_level_popup_close"]
+[connection signal="pressed" from="LoadWindow/Control/VBoxContainer/HBoxContainer/Load" to="." method="load_level"]

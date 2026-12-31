@@ -21,18 +21,18 @@ metadata/_edit_use_anchors_ = true
 
 [node name="Panel" type="Panel" parent="CanvasLayer/MainMenu" unique_id=139056917]
 layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = 581.0
-offset_top = 109.0
-offset_right = -581.0
-offset_bottom = -109.0
+offset_left = -163.0
+offset_top = 59.0
+offset_right = 163.0
+offset_bottom = -59.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/MainMenu/Panel" unique_id=582412704]
-custom_minimum_size = Vector2(20, 20)
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/MainMenu/Panel" unique_id=1099188503]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -40,21 +40,16 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Match" type="MarginContainer" parent="CanvasLayer/MainMenu/Panel/VBoxContainer" unique_id=638165666]
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/MainMenu/Panel/MarginContainer" unique_id=582412704]
 layout_mode = 2
-size_flags_vertical = 3
 
-[node name="Button" type="Button" parent="CanvasLayer/MainMenu/Panel/VBoxContainer/Match" unique_id=1756062159]
+[node name="Button" type="Button" parent="CanvasLayer/MainMenu/Panel/MarginContainer/VBoxContainer" unique_id=1756062159]
 layout_mode = 2
 size_flags_stretch_ratio = 0.0
 text = "Match"
 script = ExtResource("2_7f76o")
 
-[node name="Level Editor" type="MarginContainer" parent="CanvasLayer/MainMenu/Panel/VBoxContainer" unique_id=206925666]
-layout_mode = 2
-size_flags_vertical = 3
-
-[node name="Button" type="Button" parent="CanvasLayer/MainMenu/Panel/VBoxContainer/Level Editor" unique_id=675119136]
+[node name="Button2" type="Button" parent="CanvasLayer/MainMenu/Panel/MarginContainer/VBoxContainer" unique_id=675119136]
 layout_mode = 2
 size_flags_stretch_ratio = 0.0
 text = "Level Editor
@@ -62,41 +57,25 @@ text = "Level Editor
 script = ExtResource("2_7f76o")
 new_scene = ExtResource("3_o3dy8")
 
-[node name="Agents" type="MarginContainer" parent="CanvasLayer/MainMenu/Panel/VBoxContainer" unique_id=1257001349]
-layout_mode = 2
-size_flags_vertical = 3
-
-[node name="Button" type="Button" parent="CanvasLayer/MainMenu/Panel/VBoxContainer/Agents" unique_id=1737679658]
+[node name="Button3" type="Button" parent="CanvasLayer/MainMenu/Panel/MarginContainer/VBoxContainer" unique_id=1737679658]
 layout_mode = 2
 size_flags_stretch_ratio = 0.0
 text = "Agents"
 script = ExtResource("2_7f76o")
 
-[node name="Training" type="MarginContainer" parent="CanvasLayer/MainMenu/Panel/VBoxContainer" unique_id=1372868643]
-layout_mode = 2
-size_flags_vertical = 3
-
-[node name="Button" type="Button" parent="CanvasLayer/MainMenu/Panel/VBoxContainer/Training" unique_id=1298724862]
+[node name="Button4" type="Button" parent="CanvasLayer/MainMenu/Panel/MarginContainer/VBoxContainer" unique_id=1298724862]
 layout_mode = 2
 size_flags_stretch_ratio = 0.0
 text = "Training"
 script = ExtResource("2_7f76o")
 
-[node name="Settings" type="MarginContainer" parent="CanvasLayer/MainMenu/Panel/VBoxContainer" unique_id=785237148]
-layout_mode = 2
-size_flags_vertical = 3
-
-[node name="Button" type="Button" parent="CanvasLayer/MainMenu/Panel/VBoxContainer/Settings" unique_id=1651279610]
+[node name="Button6" type="Button" parent="CanvasLayer/MainMenu/Panel/MarginContainer/VBoxContainer" unique_id=1651279610]
 layout_mode = 2
 size_flags_stretch_ratio = 0.0
 text = "Settings"
 script = ExtResource("2_7f76o")
 
-[node name="Exit" type="MarginContainer" parent="CanvasLayer/MainMenu/Panel/VBoxContainer" unique_id=1685491586]
-layout_mode = 2
-size_flags_vertical = 3
-
-[node name="Button" type="Button" parent="CanvasLayer/MainMenu/Panel/VBoxContainer/Exit" unique_id=107004601]
+[node name="Button5" type="Button" parent="CanvasLayer/MainMenu/Panel/MarginContainer/VBoxContainer" unique_id=107004601]
 layout_mode = 2
 size_flags_stretch_ratio = 0.0
 text = "Exit
