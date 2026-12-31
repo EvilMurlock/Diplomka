@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bh46n8pp206xm"]
+
+[ext_resource type="Script" uid="uid://c1p3cojo4bonj" path="res://Specific/Scenes/Level Editor/object_texture.gd" id="1_o0gue"]
+
+[node name="ObjectTexture" type="TextureRect" unique_id=185715033]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_o0gue")

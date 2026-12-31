@@ -1,0 +1,78 @@
+[gd_resource type="Theme" format=3 uid="uid://b5tdiqybqf5bq"]
+
+[ext_resource type="StyleBox" uid="uid://bkfwpqxnf48m8" path="res://Common/UI/Theme/UI_theme_monochrome_hover.tres" id="1_5qtqu"]
+[ext_resource type="StyleBox" uid="uid://b3iqogop5kpf3" path="res://Common/UI/Theme/UI_theme_monochrome_normal.tres" id="2_qog52"]
+[ext_resource type="StyleBox" uid="uid://cjxrmoot7xu5b" path="res://Common/UI/Theme/UI_theme_monochrome_pressed.tres" id="3_gbskw"]
+[ext_resource type="FontVariation" uid="uid://c6ouw05agjr1v" path="res://Common/UI/Theme/UI_theme_monochrome_pixel_font.tres" id="4_qog52"]
+[ext_resource type="StyleBox" uid="uid://3cqpgagbqk4u" path="res://Common/UI/Theme/UI_theme_monochrome_read_only.tres" id="5_s76vh"]
+[ext_resource type="FontVariation" uid="uid://sopgtvbyr3rb" path="res://Common/UI/Theme/UI_theme_monochrome_pixel_font_border.tres" id="6_flcdk"]
+[ext_resource type="StyleBox" uid="uid://53msg7giyyxv" path="res://Common/UI/Theme/UI_theme_monochrome_fill.tres" id="7_5kruv"]
+
+[resource]
+Button/colors/font_color = Color(1, 1, 1, 1)
+Button/font_sizes/font_size = 48
+Button/fonts/font = ExtResource("4_qog52")
+Button/styles/focus = ExtResource("1_5qtqu")
+Button/styles/hover = ExtResource("1_5qtqu")
+Button/styles/normal = ExtResource("2_qog52")
+Button/styles/pressed = ExtResource("3_gbskw")
+HScrollBar/styles/grabber = ExtResource("2_qog52")
+HScrollBar/styles/grabber_highlight = ExtResource("1_5qtqu")
+HScrollBar/styles/grabber_pressed = ExtResource("3_gbskw")
+HScrollBar/styles/scroll = ExtResource("2_qog52")
+HScrollBar/styles/scroll_focus = ExtResource("1_5qtqu")
+HSlider/styles/grabber_area = ExtResource("2_qog52")
+HSlider/styles/grabber_area_highlight = ExtResource("1_5qtqu")
+HSlider/styles/slider = ExtResource("2_qog52")
+Label/font_sizes/font_size = 48
+Label/fonts/font = ExtResource("4_qog52")
+Label/styles/focus = ExtResource("1_5qtqu")
+Label/styles/normal = ExtResource("2_qog52")
+LineEdit/font_sizes/font_size = 28
+LineEdit/fonts/font = ExtResource("4_qog52")
+LineEdit/styles/focus = ExtResource("1_5qtqu")
+LineEdit/styles/normal = ExtResource("2_qog52")
+LineEdit/styles/read_only = ExtResource("5_s76vh")
+ProgressBar/colors/font_outline_color = Color(0, 0, 0, 1)
+ProgressBar/constants/outline_size = 10
+ProgressBar/font_sizes/font_size = 28
+ProgressBar/fonts/font = ExtResource("6_flcdk")
+ProgressBar/styles/background = ExtResource("2_qog52")
+ProgressBar/styles/fill = ExtResource("7_5kruv")
+TabBar/font_sizes/font_size = 28
+TabBar/fonts/font = ExtResource("4_qog52")
+TabBar/styles/button_highlight = ExtResource("1_5qtqu")
+TabBar/styles/button_pressed = ExtResource("3_gbskw")
+TabBar/styles/tab_focus = ExtResource("1_5qtqu")
+TabBar/styles/tab_hovered = ExtResource("1_5qtqu")
+TabBar/styles/tab_selected = ExtResource("1_5qtqu")
+TabBar/styles/tab_unselected = ExtResource("2_qog52")
+TextEdit/font_sizes/font_size = 28
+TextEdit/fonts/font = ExtResource("4_qog52")
+TextEdit/styles/focus = ExtResource("1_5qtqu")
+TextEdit/styles/normal = ExtResource("2_qog52")
+TextEdit/styles/read_only = ExtResource("5_s76vh")
+Tree/font_sizes/font_size = 28
+Tree/font_sizes/title_button_font_size = 28
+Tree/fonts/font = ExtResource("4_qog52")
+Tree/fonts/title_button_font = ExtResource("4_qog52")
+Tree/styles/button_hover = ExtResource("1_5qtqu")
+Tree/styles/button_pressed = ExtResource("3_gbskw")
+Tree/styles/focus = ExtResource("1_5qtqu")
+Tree/styles/hovered = ExtResource("1_5qtqu")
+Tree/styles/hovered_selected = ExtResource("1_5qtqu")
+Tree/styles/hovered_selected_focus = ExtResource("1_5qtqu")
+Tree/styles/panel = ExtResource("2_qog52")
+Tree/styles/selected = ExtResource("1_5qtqu")
+Tree/styles/selected_focus = ExtResource("1_5qtqu")
+Tree/styles/title_button_hover = ExtResource("1_5qtqu")
+Tree/styles/title_button_normal = ExtResource("2_qog52")
+Tree/styles/title_button_pressed = ExtResource("3_gbskw")
+VScrollBar/styles/grabber = ExtResource("2_qog52")
+VScrollBar/styles/grabber_highlight = ExtResource("1_5qtqu")
+VScrollBar/styles/grabber_pressed = ExtResource("3_gbskw")
+VScrollBar/styles/scroll = ExtResource("2_qog52")
+VScrollBar/styles/scroll_focus = ExtResource("1_5qtqu")
+VSlider/styles/grabber_area = ExtResource("2_qog52")
+VSlider/styles/grabber_area_highlight = ExtResource("1_5qtqu")
+VSlider/styles/slider = ExtResource("2_qog52")

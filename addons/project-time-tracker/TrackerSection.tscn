@@ -1,7 +1,7 @@
-[gd_scene load_steps=5 format=3 uid="uid://rmi3joaeeoc"]
+[gd_scene format=3 uid="uid://rmi3joaeeoc"]
 
-[ext_resource type="Script" uid="uid://ccryqsjpws1pe" path="res://addons/project-time-tracker/TrackerSection.gd" id="1_qrte8"]
-[ext_resource type="FontFile" uid="uid://ojqgt2hcmgi6" path="res://addons/project-time-tracker/NotoSans-Regular.ttf" id="2_7abe0"]
+[ext_resource type="Script" uid="uid://ccryqsjpws1pe" path="res://Addons/project-time-tracker/TrackerSection.gd" id="1_qrte8"]
+[ext_resource type="FontFile" uid="uid://ojqgt2hcmgi6" path="res://Addons/project-time-tracker/NotoSans-Regular.ttf" id="2_7abe0"]
 
 [sub_resource type="Image" id="Image_7abe0"]
 data = {

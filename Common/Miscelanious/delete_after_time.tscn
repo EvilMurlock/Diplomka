@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://byusqwhjwse72"]
+
+[ext_resource type="Script" uid="uid://cdgxgwfs1w05b" path="res://Common/Miscelanious/delete_after_time.gd" id="1_o3503"]
+
+[node name="DeleteAfterTime" type="Node" unique_id=34684821]
+script = ExtResource("1_o3503")

@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://8csnumwe43cr"]
+
+[ext_resource type="Shader" uid="uid://cltudqr1au6cj" path="res://gmtk/characters/player/flash.gdshader" id="1_1cael"]
+
+[resource]
+resource_local_to_scene = true
+shader = ExtResource("1_1cael")
+shader_parameter/flash_color = Color(1, 1, 1, 1)
+shader_parameter/flash_value = 0.0

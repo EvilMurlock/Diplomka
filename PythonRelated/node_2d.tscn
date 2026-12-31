@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bck8kwm41lils"]
 
-[ext_resource type="Script" path="res://Common/PythonRelated/RL_QNetwork_Test.py" id="1_jm70y"]
-[ext_resource type="Script" path="res://Common/PythonRelated/PyTest.py" id="3_tawpc"]
+[ext_resource type="Script" path="res://PythonRelated/RL_QNetwork_Test.py" id="1_jm70y"]
+[ext_resource type="Script" path="res://PythonRelated/PyTest.py" id="3_tawpc"]
 
 [node name="Node2D" type="Node2D" unique_id=489666306]
 

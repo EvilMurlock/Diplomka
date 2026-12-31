@@ -1,0 +1,7 @@
+[gd_resource type="FontVariation" format=3 uid="uid://sopgtvbyr3rb"]
+
+[ext_resource type="FontFile" uid="uid://dg1feq7vnuvuq" path="res://Common/UI/Fonts/pansy hand/pansyhand.ttf" id="1_4wu7v"]
+
+[resource]
+base_font = ExtResource("1_4wu7v")
+variation_transform = Transform2D(1, 0, 0, 1, 1, 1)

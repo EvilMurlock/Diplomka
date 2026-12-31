@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://ojqgt2hcmgi6"
-path="res://.godot/imported/NotoSans-Regular.ttf-28d2cd03f12d83e4c397ac9b603d7ce7.fontdata"
+path="res://.godot/imported/NotoSans-Regular.ttf-a80a45a26d3b756ed4c1677ab3d3e00d.fontdata"
 
 [deps]
 
-source_file="res://addons/project-time-tracker/NotoSans-Regular.ttf"
-dest_files=["res://.godot/imported/NotoSans-Regular.ttf-28d2cd03f12d83e4c397ac9b603d7ce7.fontdata"]
+source_file="res://Addons/project-time-tracker/NotoSans-Regular.ttf"
+dest_files=["res://.godot/imported/NotoSans-Regular.ttf-a80a45a26d3b756ed4c1677ab3d3e00d.fontdata"]
 
 [params]
 

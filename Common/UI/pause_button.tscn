@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://7i1wjn4rgw22"]
+
+[ext_resource type="Script" uid="uid://dege5s0ubs37r" path="res://gmtk/levels/settings_button.gd" id="1_tpf8j"]
+[ext_resource type="PackedScene" uid="uid://dwmqksubd4ke0" path="res://gmtk/levels/settings.tscn" id="2_bywbs"]
+
+[node name="SettingsButton" type="Button" unique_id=555622613]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -208.0
+offset_top = 24.0
+offset_right = -24.0
+offset_bottom = 99.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 48
+text = "Pause"
+script = ExtResource("1_tpf8j")
+settings_scene = ExtResource("2_bywbs")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

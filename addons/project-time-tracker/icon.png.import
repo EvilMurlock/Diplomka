@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://oo5r5lubxdep"
-path="res://.godot/imported/icon.png-43a6e44349f3cba4404c1b2f96ce1c90.ctex"
+path="res://.godot/imported/icon.png-0a9d18e0a49a84ad8f42541688b4667c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://addons/project-time-tracker/icon.png"
-dest_files=["res://.godot/imported/icon.png-43a6e44349f3cba4404c1b2f96ce1c90.ctex"]
+source_file="res://Addons/project-time-tracker/icon.png"
+dest_files=["res://.godot/imported/icon.png-0a9d18e0a49a84ad8f42541688b4667c.ctex"]
 
 [params]
 
