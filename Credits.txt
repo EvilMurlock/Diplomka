@@ -1,4 +1,17 @@
-Give credit to addons
-Credit to npfl library
+Designer
+	Bc. Samuel Juraj Koprda (EvilMurlock)
 
-Credit the fonts I used
+Sprites
+	HikaruVA
+
+
+RL training
+	npfl library
+	Bc. Samuel Juraj Koprda (EvilMurlock)
+
+Python in godot
+	Python addon
+
+
+
+	
